@@ -1,0 +1,150 @@
+:root {
+  --bg-start: #e0f7fa;
+  --bg-end: #e1bee7;
+  --face: #f2d5dc;
+  --eye-bg: #0f172a;
+  --eye-glow: #f2d5dc;
+  --mouth-color: #14b8a6;
+  --border: #94a3b8;
+  --text: #0a0f1e;
+  --led-color: #10b981;
+}
+
+.visage-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  user-select: none;
+  overflow: hidden;
+}
+
+.titre-robot {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--text);
+  
+}
+
+.titre-robot h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #0a0f1e;
+}
+
+.titre-robot p {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+.robot-face {
+  width: 280px;
+  height: 240px;
+  background: var(--face);
+  border: 3px solid var(--border);
+  border-radius: 24px;
+  position: relative;
+  box-shadow:
+    0 0 50px rgba(56, 189, 248, 0.4),
+    inset 0 0 25px rgba(56, 189, 248, 0.3);
+  animation: float 4.5s ease-in-out infinite;
+}
+
+/* Eyes */
+.eye {
+  width: 40px;
+  height: 40px;
+  background: var(--eye-bg);
+  border-radius: 50%;
+  box-shadow: 0 0 18px var(--eye-glow);
+  position: absolute;
+  top: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-eye {
+  left: 50px;
+}
+
+.right-eye {
+  right: 50px;
+}
+
+.eye-closed {
+  background: var(--face);
+  height: 12px !important;
+  box-shadow: none !important;
+  border-radius: 8px;
+  top: 72px !important;
+}
+
+.pupil {
+  width: 14px;
+  height: 14px;
+  background: var(--eye-glow);
+  border-radius: 50%;
+  box-shadow: 0 0 18px var(--eye-glow), inset 0 0 6px rgba(255, 255, 255, 0.7);
+  transition: transform 0.8s ease;
+}
+
+/* Mouth */
+.mouth {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 60px;
+  border-bottom: 8px solid var(--mouth-color);
+  border-radius: 0 0 70px 70px / 0 0 60px 60px;
+  background: transparent;
+  box-shadow: 0 0 20px var(--mouth-color);
+  animation: smilePulse 3s infinite ease-in-out;
+}
+
+/* LED */
+.led-light {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 16px;
+  height: 16px;
+  background: var(--led-color);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--led-color), inset 0 0 5px #4ade80;
+  animation: ledBlink 3s infinite ease-in-out;
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes smilePulse {
+  0%, 100% {
+    border-color: var(--mouth-color);
+    box-shadow: 0 0 20px var(--mouth-color);
+  }
+  50% {
+    border-color: #0d9488;
+    box-shadow: 0 0 28px #0d9488;
+  }
+}
+
+@keyframes ledBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}

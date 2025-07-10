@@ -2,7 +2,15 @@ import { Redirect, Route } from 'react-router-dom';
 import { IonApp, IonRouterOutlet, setupIonicReact } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
 import Home from './pages/Home';
+import Login from './pages/Login';
+import CreateUser from './pages/CreateUser';
+import Control from './pages/Control';
+import Camera from './pages/Camera';
+import RobotModern from './pages/RobotModern';
+import Para from './pages/Para';
+import VideoControl from './pages/VideoControl';
 
+import Hystorique from './pages/Hystorique';
 /* Core CSS required for Ionic components to work properly */
 import '@ionic/react/css/core.css';
 
@@ -38,12 +46,19 @@ setupIonicReact();
 const App: React.FC = () => (
   <IonApp>
     <IonReactRouter>
-      <IonRouterOutlet>
-        <Route exact path="/home">
-          <Home />
-        </Route>
+     
+        <IonRouterOutlet>
+        <Route exact path="/login" component={Login} />
+        <Route exact path="/VideoControl" component={VideoControl} />
+        <Route exact path="/CreateUser" component={CreateUser} />
+        <Route exact path="/home" component={Home} />
+        <Route exact path="/control" component={Control} />
+        <Route exact path="/camera" component={Camera} />
+        <Route exact path="/Para" component={Para} />
+        <Route exact path="/Hystorique" component={Hystorique} />
+        <Route exact path="/RobotModern" component={RobotModern} />
         <Route exact path="/">
-          <Redirect to="/home" />
+          <Redirect to="/login" />
         </Route>
       </IonRouterOutlet>
     </IonReactRouter>

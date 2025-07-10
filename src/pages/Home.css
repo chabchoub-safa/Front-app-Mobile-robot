@@ -1,0 +1,32 @@
+.home-background {
+  --background: transparent;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-overlay {
+ /* effet sombre sur l’image */
+  padding: 20px;
+  border-radius: 60px;
+  text-align: center;
+   margin-top: 100px;
+}
+
+.home-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.home-subtitle {
+  font-size: 18px;
+  color: rgb(3, 3, 3);
+}

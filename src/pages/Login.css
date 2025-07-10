@@ -1,0 +1,156 @@
+.login-background {
+  --background: transparent;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-wrapper {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+
+}
+
+.login-card {
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  background-color: #ffffffee;
+  animation: fadeInUp 0.6s ease forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.login-logo {
+  width: 100px;
+  margin: 20px auto 0 auto;
+  display: block;
+  animation: scaleIn 0.6s ease forwards;
+}
+@media (max-width: 600px) {
+.login-title {
+  text-align: center;
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: bold;
+}}
+
+.login-input {
+  --padding-start: 0;
+  padding: 6px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.input-line {
+  border-bottom: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.password-input-wrapper {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  font-size: 22px;
+  color: #666;
+  cursor: pointer;
+}
+
+.login-button {
+  margin-top: 20px;
+  --background: #6200ea;
+  --border-radius: 40px;
+  font-weight: bold;
+  color: white;
+  transition: all 0.3s ease-in-out;
+
+  /* Taille par défaut */
+  width: 250px;
+  height: 45px;
+  font-size: 16px;
+
+  /* Centrage */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ✅ Responsive : plus petit sur téléphone */
+@media (max-width: 600px) {
+  .login-button {
+    width: 70%;       /* Plus petit */
+    font-size: 14px;  /* Texte un peu plus petit */
+  }
+}
+.login-button:hover {
+  transform: scale(1.05);
+}
+
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Alerte personnalisée */
+.custom-alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.custom-alert-box {
+  width: 300px;
+  background-color: #fff;
+  border: 2px solid #b71c1c;
+  border-radius: 8px;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  animation: fadeInUp 0.3s ease-out forwards;
+}
+
+.custom-alert-header {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #b71c1c;
+}
+
+.custom-alert-message {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.custom-alert-buttons {
+  text-align: center;
+}

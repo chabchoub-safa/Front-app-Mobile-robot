@@ -1,0 +1,29 @@
+.para-background {
+  --background: transparent;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  background-position: center;
+  backdrop-filter: blur(5px);
+}
+
+.para-container {
+  background: transparent;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 0 10px rgba(236, 234, 234, 0.2);
+}
+h2 {
+  color: white;
+}
+ion-item, ion-label {
+  color: rgb(2, 2, 2) !important;
+}
+
+/* Ajuste le placeholder input pour qu'il soit aussi blanc */
+ion-input::part(native) {
+  color: rgb(0, 0, 0);
+}
+
+ion-input::part(placeholder) {
+  color: #000000;
+}

@@ -1,0 +1,42 @@
+.create-background {
+  --background: transparent;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.create-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 24px;
+  margin: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  max-width: 420px;
+  width: 100%;
+}
+
+.title {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.create-button {
+  margin-top: 24px;
+  --background: #42a5f5;
+  --color: white;
+  font-weight: bold;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.create-button:hover {
+  transform: scale(1.03);
+}
+.espace{
+   margin-top: 5px;
+}
